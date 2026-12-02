@@ -1,3 +1,16 @@
+## [2.265.0](https://github.com/wmfs/tymly-runner/compare/v2.264.0...v2.265.0) (2026-12-02)
+
+### Build system dependencies :hammer:
+
+* **deps-dev:** update dependency @wmfs/tymly-pg-plugin to v1.356.0 ([#1038](https://github.com/wmfs/tymly-runner/issues/1038)) ([549f1d1](https://github.com/wmfs/tymly-runner/commit/549f1d1bb7c2a57603403894b784799c4a6ae9d6))
+* **deps-dev:** update dependency @wmfs/tymly-pg-plugin to v1.357.0 ([#1040](https://github.com/wmfs/tymly-runner/issues/1040)) ([159b9c9](https://github.com/wmfs/tymly-runner/commit/159b9c93496bfb6aa2700f73b01fcd62cfc432c3))
+* **deps:** update dependency @wmfs/tymly to v1.334.0 ([#1042](https://github.com/wmfs/tymly-runner/issues/1042)) ([b299fe8](https://github.com/wmfs/tymly-runner/commit/b299fe8d123a6a59316dba876c790a6edeaf36f1))
+
+### CICD Configuration Changes :construction_worker:
+
+* add tymly-ci commit check [sc-34622] ([8ea4a6a](https://github.com/wmfs/tymly-runner/commit/8ea4a6abec23700df1ae2ccde38b676cbe571cff))
+* use wmfs/tymly-ci@1 [sc-34622] ([#1041](https://github.com/wmfs/tymly-runner/issues/1041)) ([474163b](https://github.com/wmfs/tymly-runner/commit/474163b59c2d79d647213a65b8c44e4628b62db2))
+
 ## [2.264.0](https://github.com/wmfs/tymly-runner/compare/v2.263.0...v2.264.0) (2026-11-20)
 
 ### Build system dependencies :hammer:
