@@ -1,3 +1,12 @@
+## [2.266.0](https://github.com/wmfs/tymly-runner/compare/v2.265.0...v2.266.0) (2026-12-21)
+
+### Build system dependencies :hammer:
+
+* **deps-dev:** update dependency cz-conventional-changelog to v6 ([#1043](https://github.com/wmfs/tymly-runner/issues/1043)) ([8a4a9ea](https://github.com/wmfs/tymly-runner/commit/8a4a9ea4f021b80bfc6f3825bebb7c2c0048584c))
+* **deps-dev:** update dependency semantic-release to v26 ([#1044](https://github.com/wmfs/tymly-runner/issues/1044)) ([387eb5a](https://github.com/wmfs/tymly-runner/commit/387eb5a5859c2163a6ccfeeb0385c8a06b47cfda))
+* **deps-dev:** update devdependencies (non-major) ([#1045](https://github.com/wmfs/tymly-runner/issues/1045)) ([8993c10](https://github.com/wmfs/tymly-runner/commit/8993c1059d1762b8600b7ba44348305c87a59d91))
+* **deps:** update dependency @wmfs/tymly to v1.337.0 ([#1046](https://github.com/wmfs/tymly-runner/issues/1046)) ([84e4191](https://github.com/wmfs/tymly-runner/commit/84e4191ab7b4fb5f2d2390318ceed1f466cfc25a))
+
 ## [2.265.0](https://github.com/wmfs/tymly-runner/compare/v2.264.0...v2.265.0) (2026-12-02)
 
 ### Build system dependencies :hammer:
